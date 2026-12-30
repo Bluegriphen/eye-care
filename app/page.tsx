@@ -1,28 +1,9 @@
-import Button from "@/components/ui/Button";
+import React from 'react'
 
-
-export default function Home() {
+const page = () => {
   return (
-    <main>
-      <h1>Button Variants</h1>
-
-      <Button>Book appointment</Button>
-
-      <Button variant="outline">
-        Staff login
-      </Button>
-
-      <Button variant="ghost">
-        View history
-      </Button>
-
-      <Button variant="danger">
-        Cancel visit
-      </Button>
-
-      <Button disabled>
-        Unavailable
-      </Button>
-    </main>
-  );
+    <div>page</div>
+  )
 }
+
+export default page

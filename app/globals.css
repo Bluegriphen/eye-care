@@ -1,26 +1,127 @@
+
 @import "tailwindcss";
 
+/* =================================
+   Global Color System
+================================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand Colors */
+  --color-primary: #117C72;
+  --color-primary-hover: #09685F;
+  --color-primary-light: #E8F4F2;
+
+  /* Background Colors */
+  --color-background: #FFFFFF;
+  --color-surface: #F8FAFA;
+
+  /* Text Colors */
+  --color-text-primary: #1F2937;
+  --color-text-secondary: #64748B;
+  --color-text-white: #FFFFFF;
+
+  /* Border Colors */
+  --color-border: #D5DCE0;
+
+  /* Status Colors */
+  --color-success: #26764D;
+  --color-success-light: #E8F5EE;
+
+  --color-danger: #C90019;
+  --color-danger-hover: #A90015;
+  --color-danger-light: #FDECEC;
+
+  --color-warning: #D99A27;
+
+  /* Disabled */
+  --color-disabled: #8BBDB7;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* =================================
+   Global Styles
+================================= */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* =================================
+   Button Component
+================================= */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 14px 28px;
+
+  border: 1px solid transparent;
+  border-radius: 20px;
+
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Primary */
+.button-primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-white);
+}
+
+.button-primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
+
+/* Outline */
+.button-outline {
+  background-color: transparent;
+  border-color: var(--color-border);
+  color: var(--color-primary);
+}
+
+.button-outline:hover:not(:disabled) {
+  background-color: var(--color-primary-light);
+}
+
+/* Ghost */
+.button-ghost {
+  background-color: transparent;
+  color: var(--color-primary);
+}
+
+.button-ghost:hover:not(:disabled) {
+  background-color: var(--color-primary-light);
+}
+
+/* Danger */
+.button-danger {
+  background-color: var(--color-danger);
+  color: var(--color-text-white);
+}
+
+.button-danger:hover:not(:disabled) {
+  background-color: var(--color-danger-hover);
+}
+
+/* Disabled */
+.button:disabled {
+  background-color: var(--color-disabled);
+  color: var(--color-text-white);
+  cursor: not-allowed;
+  opacity: 0.7;
 }

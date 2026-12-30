@@ -54,6 +54,13 @@
   --spacing-gutter-xl: 32px;
   --spacing-section: 48px;
   --spacing-page-margin: 24px;
+
+  /* Border radius scale from Drishti spec */
+  --radius-sm: 6px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
 }
 
 @layer components {
@@ -210,6 +217,7 @@
     transition-delay: var(--motion-surface-delay);
     transition-timing-function: var(--motion-surface-easing);
   }
+
 }
 
 :root {

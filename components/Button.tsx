@@ -14,13 +14,13 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
     primary:
         "bg-primary text-on-primary hover:opacity-95 disabled:opacity-50",
     secondary:
-        "bg-secondary-container text-on-secondary-container hover:opacity-90 disabled:opacity-50",
+        "border border-surface-container-high text-primary hover:opacity-90 disabled:opacity-50",
     outline:
-        "border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low disabled:opacity-50",
+        "border-none text-primary hover:bg-surface-container-low disabled:opacity-50",
     danger:
-        "bg-error-container text-on-error-container hover:opacity-90 disabled:opacity-50",
+        "bg-error text-on-primary hover:opacity-90 disabled:opacity-50",
     icon:
-        "h-10 w-10 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low disabled:opacity-50",
+        "h-[40px] w-[40px] rounded-default border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low disabled:opacity-50",
 };
 
 export const Button = ({
@@ -37,7 +37,7 @@ export const Button = ({
     return (
         <button
             type={type}
-            className={`motion-state type-label-lg inline-flex items-center justify-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${isIconOnly ? "" : "rounded-lg px-4 py-2"
+            className={`motion-state type-label-lg inline-flex items-center justify-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${isIconOnly ? "" : "rounded-default px-4 py-2"
                 } ${VARIANT_CLASSES[variant]} ${className}`}
             {...props}
         >

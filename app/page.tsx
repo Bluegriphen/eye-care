@@ -17,7 +17,7 @@ export default function Page() {
       <Button variant="primary" leftIcon={<PlusIcon />}>
         Register patient
       </Button>
-      <Button variant="outline" disabled>
+      <Button variant="primary" disabled>
         Unavailable
       </Button>
       <Button variant="icon" aria-label="Close">

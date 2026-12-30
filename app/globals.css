@@ -3,15 +3,262 @@
 @theme inline {
   --font-sans: var(--font-rubik);
   --font-heading: var(--font-outfit);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --font-rubik: "Rubik", sans-serif;
   --font-outfit: "Outfit", Arial, sans-serif;
+
+  /* Colors */
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+
+  --color-surface: var(--surface);
+  --color-on-surface: var(--on-surface);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  --color-success: var(--success);
+  --color-on-success: var(--on-success);
+  --color-success-container: var(--success-container);
+  --color-on-success-container: var(--on-success-container);
+
+  --color-warning: var(--warning);
+  --color-on-warning: var(--on-warning);
+  --color-warning-container: var(--warning-container);
+  --color-on-warning-container: var(--on-warning-container);
+
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+
+  /* Spacing scale */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+}
+
+@layer components {
+
+  /* Display & Headlines -> Outfit */
+  .type-display-lg {
+    font-family: var(--font-outfit), Arial, sans-serif;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 52px;
+    letter-spacing: -0.5px;
+  }
+
+  .type-display-lg-mobile {
+    font-family: var(--font-outfit), Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 40px;
+    letter-spacing: -0.25px;
+  }
+
+  .type-headline-lg {
+    font-family: var(--font-outfit), Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 36px;
+    letter-spacing: -0.25px;
+  }
+
+  .type-headline-md {
+    font-family: var(--font-outfit), Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: -0.15px;
+  }
+
+  /* Titles, Body & Labels -> Rubik */
+  .type-title-lg {
+    font-family: var(--font-rubik), sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: 0px;
+  }
+
+  .type-title-md {
+    font-family: var(--font-rubik), sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 0px;
+  }
+
+  .type-body-lg {
+    font-family: var(--font-rubik), sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0px;
+  }
+
+  .type-body-md {
+    font-family: var(--font-rubik), sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0px;
+  }
+
+  .type-label-lg {
+    font-family: var(--font-rubik), sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.1px;
+  }
+
+  .type-label-md {
+    font-family: var(--font-rubik), sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+  }
+
+  .type-label-sm {
+    font-family: var(--font-rubik), sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 14px;
+    letter-spacing: 0.25px;
+  }
+
+  /* Monospace & Clinical Metrics */
+  .type-mono-lg {
+    font-family: var(--font-mono);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    letter-spacing: 0px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .type-mono-md {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Main workspace container */
+  .clinical-workspace {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding: var(--spacing-gutter-md);
+  }
+
+  @media (min-width: 768px) {
+    .clinical-workspace {
+      padding: var(--spacing-page-margin);
+    }
+  }
+
+  /* 12-column clinical grid */
+  .clinical-grid-12 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--spacing-gutter-md);
+  }
+
+  @media (min-width: 1024px) {
+    .clinical-grid-12 {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--spacing-gutter-lg);
+    }
+  }
+
+  /* Interactive state transition */
+  .motion-state {
+    transition-property: transform, opacity, color, background-color, border-color;
+    transition-duration: var(--motion-state-duration);
+    transition-delay: var(--motion-state-delay);
+    transition-timing-function: var(--motion-state-easing);
+  }
+
+  /* Drawer / modal / surface entrance transition */
+  .motion-surface-enter {
+    transition-property: transform, opacity, color, background-color, border-color;
+    transition-duration: var(--motion-surface-duration);
+    transition-delay: var(--motion-surface-delay);
+    transition-timing-function: var(--motion-surface-easing);
+  }
 }
 
 :root {
-  /* secondary / body font */
+  /* Secondary / body font */
   --font-rubik: "Rubik", sans-serif;
-  /* Heading font  */
+  /* Heading font */
   --font-outfit: "Outfit", Arial, sans-serif;
+
+  /* Colors */
+  --primary: #0F766E;
+  --on-primary: #FFFFFF;
+  --primary-container: #CCFBF1;
+  --on-primary-container: #042F2E;
+  --accent: #3B82F6;
+  --on-accent: #0F172A;
+  --secondary: #0058BE;
+  --on-secondary: #FFFFFF;
+  --secondary-container: #DBEAFE;
+  --on-secondary-container: #1E3A8A;
+  --surface: #F8FAFC;
+  --on-surface: #0F172A;
+  --surface-container-lowest: #FFFFFF;
+  --surface-container-low: #F1F5F9;
+  --surface-container: #E2E8F0;
+  --surface-container-high: #CBD5E1;
+  --on-surface-variant: #475569;
+  --outline: #64748B;
+  --outline-variant: #CBD5E1;
+  --success: #006C4A;
+  --on-success: #FFFFFF;
+  --success-container: #DCFCE7;
+  --on-success-container: #052E16;
+  --warning: #904D00;
+  --on-warning: #FFFFFF;
+  --warning-container: #FEF3C7;
+  --on-warning-container: #451A03;
+  --error: #BF0715;
+  --on-error: #FFFFFF;
+  --error-container: #FEE2E2;
+  --on-error-container: #7F1D1D;
+
+  /* Motion tokens */
+  --motion-state-duration: 120ms;
+  --motion-state-delay: 0ms;
+  --motion-state-easing: ease-out;
+
+  --motion-surface-duration: 200ms;
+  --motion-surface-delay: 0ms;
+  --motion-surface-easing: cubic-bezier(0.2, 0, 0, 1);
 }
 
 @font-face {
@@ -86,7 +333,6 @@
   font-display: swap;
 }
 
-
 @font-face {
   font-family: "Rubik";
   src: url("../fonts/Rubik-Black.woff2") format("woff2");
@@ -110,8 +356,6 @@
   font-style: normal;
   font-display: swap;
 }
-
-
 
 @font-face {
   font-family: "Rubik";
@@ -145,11 +389,11 @@
   font-display: swap;
 }
 
-
-
 @layer base {
   body {
-    font-family: 'Rubik', sans-serif;
+    font-family: var(--font-rubik);
+    background-color: var(--surface);
+    color: var(--on-surface);
   }
 
   h1,
@@ -158,6 +402,15 @@
   h4,
   h5,
   h6 {
-    font-family: 'Outfit', Arial;
+    font-family: var(--font-outfit), Arial, sans-serif;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .motion-state,
+  .motion-surface-enter {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
   }
 }

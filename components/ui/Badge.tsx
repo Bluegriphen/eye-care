@@ -1,8 +1,8 @@
 import React from "react";
-import Schedule from "./icons/Schedule";
-import HowToReg from "./icons/HowToReg";
-import CheckCircle from "./icons/CheckCircle";
-import Cancel from "./icons/Cancel";
+import Cancel from "../icons/Cancel";
+import CheckCircle from "../icons/CheckCircle";
+import HowToReg from "../icons/HowToReg";
+import Schedule from "../icons/Schedule";
 
 export type AppointmentStatus =
     | "Booked"

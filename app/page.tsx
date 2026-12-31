@@ -1,13 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import Badge from "@/components/Badge";
-import { Button } from "@/components/Button";
 import Card from "@/components/Card";
 import CrossIcon from "@/components/icons/CrossIcon";
 import PlusIcon from "@/components/icons/PlusIcon";
-import { FormField } from "@/components/InputField";
+import { FormField } from "@/components/ui/InputField";
 import Table from "@/components/Table";
+import { Button } from "@/components/ui/Button";
+import Badge from "@/components/ui/Badge";
 
 
 export default function Page() {
@@ -50,3 +50,4 @@ export default function Page() {
     </main>
   );
 }
+

@@ -1,6 +1,4 @@
 import React from "react";
-import PlusIcon from "./icons/PlusIcon";
-import CrossIcon from "./icons/CrossIcon";
 
 export type ButtonVariant = "primary" | "secondary" | "outline" | "danger" | "icon";
 

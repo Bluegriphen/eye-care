@@ -1,13 +1,19 @@
+"use client";
+
+import { useState } from "react";
 import Badge from "@/components/Badge";
 import { Button } from "@/components/Button";
 import Card from "@/components/Card";
 import CrossIcon from "@/components/icons/CrossIcon";
 import PlusIcon from "@/components/icons/PlusIcon";
-import InputField from "@/components/InputField";
+import { FormField } from "@/components/InputField";
 import Table from "@/components/Table";
 
 
 export default function Page() {
+  const [patientName, setPatientName] = useState("");
+  const [patientPhone, setPatientPhone] = useState("");
+
   return (
     <main className="clinical-workspace space-y-6">
       <Button variant="primary">Book appointment</Button>
@@ -25,7 +31,21 @@ export default function Page() {
       </Button>
       <Card />
       <Badge />
-      <InputField />
+      <FormField
+        id="patient-name"
+        label="Patient name"
+        placeholder="Enter patient name"
+        value={patientName}
+        onChange={(event) => setPatientName(event.target.value)}
+      />
+      <FormField
+        id="patient-phone"
+        label="Phone number"
+        type="number"
+        placeholder="Enter phone number"
+        value={patientPhone}
+        onChange={(event) => setPatientPhone(event.target.value)}
+      />
       <Table />
     </main>
   );

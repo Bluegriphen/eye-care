@@ -2,6 +2,7 @@ import { ClipboardPen } from "../icons/ClipboardPen";
 import { Clock } from "../icons/Clock";
 import { Microscope } from "../icons/Microscope";
 import { Stethoscope } from "../icons/Stethoscope";
+import { Card } from "../ui/Card";
 
 const features = [
   {
@@ -30,7 +31,8 @@ export const Feature = () => {
     <section className="clinical-workspace relative -mt-16 py-0">
       <ul className="grid gap-px overflow-hidden rounded-default border border-outline-variant sm:grid-cols-2 lg:grid-cols-4">
         {features.map((feature, index) => (
-          <li
+          <Card
+            as="li"
             key={index}
             className="bg-surface-container-lowest p-gutter-lg text-center"
           >
@@ -42,7 +44,7 @@ export const Feature = () => {
             <p className="type-body-md mt-gutter-sm text-on-surface-variant">
               {feature.description}
             </p>
-          </li>
+          </Card>
         ))}
       </ul>
     </section>

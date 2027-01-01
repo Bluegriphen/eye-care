@@ -79,7 +79,7 @@
   letter-spacing: -0.25px;
 }
 @layer components {
-
+  
   /* Display & Headlines -> Outfit */
  
   .type-headline-lg {
@@ -217,6 +217,14 @@
     transition-delay: var(--motion-surface-delay);
     transition-timing-function: var(--motion-surface-easing);
   }
+
+  /*card*/
+  .card{
+    background:var(--surface-container-lowest);
+    border:1px solid var(--outline-variant);
+    border-radius:var(--radius-md);
+    box-shadow:0 1px 2px rgb(15 23 42 / 0.05);
+  } 
 
 }
 

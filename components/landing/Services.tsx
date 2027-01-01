@@ -6,6 +6,7 @@ import { Eye } from "../icons/Eye";
 import { Glasses } from "../icons/Glasses";
 import { ScanEye } from "../icons/ScanEye";
 import { Button } from "../ui/Button";
+import { Card } from "../ui/Card";
 import { SectionHeading } from "../ui/SectionHeading";
 
 const blue = "bg-secondary-container text-on-secondary-container";
@@ -66,7 +67,8 @@ export const Services = () => {
 
         <ul className="mt-gutter-xl grid gap-gutter-lg sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, index) => (
-            <li
+            <Card
+              as="li"
               key={index}
               className="rounded-default border border-outline-variant bg-surface-container-lowest p-gutter-lg text-center"
             >
@@ -79,7 +81,7 @@ export const Services = () => {
               <p className="type-body-md mt-gutter-sm text-on-surface-variant">
                 {service.description}
               </p>
-            </li>
+            </Card>
           ))}
         </ul>
 

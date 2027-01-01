@@ -1,3 +1,4 @@
+import { About } from "@/components/landing/About";
 import { AppointmentCta } from "@/components/landing/AppointmentCta";
 import { Feature } from "@/components/landing/Features";
 import Hero from "@/components/landing/Hero";
@@ -12,6 +13,7 @@ const Home = () => {
       <Feature />
       <Services />
       <AppointmentCta />
+      <About />
     </div>
   );
 };

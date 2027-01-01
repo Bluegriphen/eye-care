@@ -7,7 +7,7 @@ export const ArrowRight = () => {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <g clip-path="url(#clip0_41_61)">
+      <g clipPath="url(#clip0_41_61)">
         <path
           d="M10.2652 8.88334H2.34636V7.11666H10.2652L6.73911 3.59058L8 2.34636L13.6536 8L8 13.6536L6.73911 12.4094L10.2652 8.88334Z"
           fill="currentColor"

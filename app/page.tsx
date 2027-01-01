@@ -3,6 +3,7 @@ import { AppointmentCta } from "@/components/landing/AppointmentCta";
 import { Feature } from "@/components/landing/Features";
 import Hero from "@/components/landing/Hero";
 import Navbar from "@/components/landing/Navbar";
+import { PatientStory } from "@/components/landing/PatientStory";
 import { Services } from "@/components/landing/Services";
 
 const Home = () => {
@@ -14,6 +15,7 @@ const Home = () => {
       <Services />
       <AppointmentCta />
       <About />
+      <PatientStory />
     </div>
   );
 };

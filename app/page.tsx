@@ -1,6 +1,7 @@
 import { Feature } from "@/components/landing/Features";
 import Hero from "@/components/landing/Hero";
 import Navbar from "@/components/landing/Navbar";
+import { Services } from "@/components/landing/Services";
 
 const Home = () => {
   return (
@@ -8,6 +9,7 @@ const Home = () => {
       <Navbar />
       <Hero />
       <Feature />
+      <Services />
     </div>
   );
 };

@@ -3,6 +3,9 @@ import Link from "next/link";
 import heroImage from "@/public/images/Modern slit-lamp biomicroscope inside Drishti Eye Care examination room.svg";
 import { Stars } from "../icons/Star";
 import { BadgeCheck } from "../icons/BadgeCheck";
+import { Button } from "../ui/Button";
+import Calander from "../ui/Calander";
+import { ArrowRight } from "../icons/ArrowRight";
 const avatars = [
   { initials: "AK", style: "bg-primary text-on-primary" },
   { initials: "MN", style: "bg-secondary text-on-secondary" },
@@ -11,7 +14,7 @@ const avatars = [
 
 export default function Hero() {
   return (
-    <section className="bg-surface-container-low w-full">
+    <section className="bg-surface-container-low w-full border-b border-outline-variant">
       <div className="clinical-workspace">
         <div className="clinical-grid-12 items-center pt-2 pb-20">
           {/* Left: text */}
@@ -33,20 +36,12 @@ export default function Hero() {
             </p>
 
             <div className="mt-gutter-lg flex flex-col gap-gutter-md sm:flex-row">
-              <Link
-                href="/book"
-                className="type-label-lg motion-state inline-flex items-center justify-center gap-gutter-sm rounded-default bg-primary px-gutter-xl py-gutter-md text-on-primary hover:opacity-90"
-              >
-                {/* <CalendarDays className="size-4" aria-hidden /> */}
-                Book an appointment
-              </Link>
-              <Link
-                href="/login"
-                className="type-label-lg motion-state inline-flex items-center justify-center gap-gutter-sm rounded-default border border-outline-variant bg-surface-container-lowest px-gutter-xl py-gutter-md text-primary hover:bg-primary-container"
-              >
-                Staff login
-                {/* <ArrowRight className="size-4" aria-hidden /> */}
-              </Link>
+              <Button>
+                <Calander /> Book an appointment
+              </Button>
+              <Button variant="secondary">
+                Staff login <ArrowRight />
+              </Button>
             </div>
 
             <div className="mt-gutter-xl flex items-center gap-gutter-md">
@@ -65,7 +60,7 @@ export default function Hero() {
                 <div className="flex items-center gap-gutter-xs text-warning">
                   {Array.from({ length: 5 }).map((_, i) => (
                     // <Star key={i} className="size-4 fill-current" aria-hidden />
-                    <Stars />
+                    <Stars key={i} />
                   ))}
                   <span className="type-mono-md ml-gutter-xs text-on-surface">
                     4.9 / 5.0

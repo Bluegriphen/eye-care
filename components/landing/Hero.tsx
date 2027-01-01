@@ -4,8 +4,8 @@ import heroImage from "@/public/images/Modern slit-lamp biomicroscope inside Dri
 import { Stars } from "../icons/Star";
 import { BadgeCheck } from "../icons/BadgeCheck";
 import { Button } from "../ui/Button";
-import Calander from "../ui/Calander";
 import { ArrowRight } from "../icons/ArrowRight";
+import { Calander } from "../icons/Calander";
 const avatars = [
   { initials: "AK", style: "bg-primary text-on-primary" },
   { initials: "MN", style: "bg-secondary text-on-secondary" },

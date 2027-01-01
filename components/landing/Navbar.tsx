@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "../ui/Button";
-import Calander from "../ui/Calander";
+import { Calander } from "../icons/Calander";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },

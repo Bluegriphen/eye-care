@@ -1,0 +1,23 @@
+export const ArrowRight = () => {
+  return (
+    <svg
+      width="16"
+      height="16"
+      viewBox="0 0 16 16"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <g clip-path="url(#clip0_41_61)">
+        <path
+          d="M10.2652 8.88334H2.34636V7.11666H10.2652L6.73911 3.59058L8 2.34636L13.6536 8L8 13.6536L6.73911 12.4094L10.2652 8.88334Z"
+          fill="#0F766E"
+        />
+      </g>
+      <defs>
+        <clipPath id="clip0_41_61">
+          <rect width="16" height="16" fill="white" />
+        </clipPath>
+      </defs>
+    </svg>
+  );
+};

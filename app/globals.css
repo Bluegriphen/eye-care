@@ -63,25 +63,25 @@
   --radius-full: 9999px;
 }
 
+@utility type-display-lg {
+  font-family: var(--font-outfit), Arial, sans-serif;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 52px;
+  letter-spacing: -0.5px;
+}
+
+@utility type-display-lg-mobile {
+  font-family: var(--font-outfit), Arial, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: -0.25px;
+}
 @layer components {
 
   /* Display & Headlines -> Outfit */
-  .type-display-lg {
-    font-family: var(--font-outfit), Arial, sans-serif;
-    font-size: 44px;
-    font-weight: 700;
-    line-height: 52px;
-    letter-spacing: -0.5px;
-  }
-
-  .type-display-lg-mobile {
-    font-family: var(--font-outfit), Arial, sans-serif;
-    font-size: 32px;
-    font-weight: 700;
-    line-height: 40px;
-    letter-spacing: -0.25px;
-  }
-
+ 
   .type-headline-lg {
     font-family: var(--font-outfit), Arial, sans-serif;
     font-size: 28px;

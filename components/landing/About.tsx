@@ -1,6 +1,8 @@
 import Photo from "@/public/images/Ophthalmology diagnostic suite with digital phoropter and visual acuity chart.svg";
 import Image from "next/image";
 import { RightIcon } from "../icons/RigtIcon";
+import { Button } from "../ui/Button";
+import { ArrowRight } from "../icons/ArrowRight";
 const points = [
   "Comprehensive eye care for children, adults, and seniors",
   "Structured digital refraction, IOP, and slit-lamp records",
@@ -46,6 +48,11 @@ export const About = () => {
                 </li>
               ))}
             </ul>
+            <div>
+              <Button>
+                Explore our specialist <ArrowRight />{" "}
+              </Button>
+            </div>
           </div>
         </div>
       </div>
